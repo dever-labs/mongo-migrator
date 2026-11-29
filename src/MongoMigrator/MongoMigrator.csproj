@@ -35,9 +35,9 @@
     <None Include="..\..\README.md" Pack="true" PackagePath="\" />
   </ItemGroup>
 
-  <!-- MongoDB.Driver: any 3.x, guarded against breaking 4.0 major -->
+  <!-- MongoDB.Driver: 3.14+ (patched Snappier/SharpCompress transitives), guarded against breaking 4.0 major -->
   <ItemGroup>
-    <PackageReference Include="MongoDB.Driver" Version="[3.0.0, 4.0.0)" />
+    <PackageReference Include="MongoDB.Driver" Version="[3.14.0, 4.0.0)" />
   </ItemGroup>
 
   <!-- Microsoft.Extensions.*: scoped to the matching major so consumers
@@ -61,9 +61,9 @@
   </ItemGroup>
 
   <ItemGroup Condition="'$(TargetFramework)' == 'net11.0'">
-    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="[11.0.0-preview.1, 12.0.0)" />
-    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="[11.0.0-preview.1, 12.0.0)" />
-    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="[11.0.0-preview.1, 12.0.0)" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="[11.0.0, 12.0.0)" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="[11.0.0, 12.0.0)" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="[11.0.0, 12.0.0)" />
   </ItemGroup>
 
 </Project>
